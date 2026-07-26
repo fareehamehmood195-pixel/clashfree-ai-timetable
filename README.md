@@ -1,4 +1,10 @@
 # ClashFree — AI Timetable Clash Detector
+<img width="3007" height="1487" alt="IMG_4720" src="https://github.com/user-attachments/assets/54b91ecb-0e2a-4793-a4c0-e895cb6f7919" />
+<img width="2993" height="1408" alt="IMG_4719" src="https://github.com/user-attachments/assets/ab7775a0-b011-4841-8c5a-ef63d7ffa341" />
+<img width="3090" height="1347" alt="IMG_4718" src="https://github.com/user-attachments/assets/a9e7a103-d16c-4fd6-89e7-4eaeb4d5ee63" />
+<img width="2897" height="1427" alt="IMG_4717" src="https://github.com/user-attachments/assets/e19a9b55-b17f-4492-8407-3741d24537a9" />
+<img width="2855" height="1515" alt="IMG_4716" src="https://github.com/user-attachments/assets/2981a192-872c-4f04-be88-4c41418a001c" />
+<img width="3270" height="1355" alt="IMG_4722" src="https://github.com/user-attachments/assets/58115e1c-3851-43c2-a5cb-1e082c940efa" />
 
 ClashFree helps students avoid the frustration of scheduling conflicts. Every semester, students manually cross-check their course timings to make sure no two classes overlap — this app automates that, and adds an AI assistant that explains conflicts and suggests how to resolve them.
 
