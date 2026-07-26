@@ -27,3 +27,6 @@ ClashFree helps students avoid the frustration of scheduling conflicts. Every se
 When a clash is detected, the user can click **"Ask AI"** to get a natural-language explanation and suggestion powered by **Google Gemini API**.
 
 **System prompt used:**
+## Note
+
+The AI Assistant uses the Google Gemini API. If the API key is invalid, missing, or exceeds its quota, the AI suggestion feature may not return a response. All other timetable management and clash detection features work as expected.
